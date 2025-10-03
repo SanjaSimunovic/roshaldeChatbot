@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <title>Roshalde</title>
+    <link rel="icon" type="image/x-icon" href="fotografije/favicon.ico">
+    <link rel="stylesheet" type="text/css" href="styles.css">
+</head>
+<body>
+
+<header>
+    <h1>Roshalde</h1>
+    <nav>
+        <ul>
+            <li><a href="onama.html">O nama</a></li>
+            <li><a href="usluge.html">Proizvodi/Usluge</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+    </nav>
+</header>
+
+<img id="backgroundImage" src="fotografije/knjige.jpg" width="60%" height="60%" alt="knjige">
+
+<script src="script.js"></script>
+
+<!-- ⬇️ BotStar chatbot skripta -->
+<script>
+    var BotStar = {
+        appId: "sd1a02362-619b-4a0f-b00c-6f6e5ff63787",
+        mode: "livechat"
+    };
+    !function(t, a) {
+        var e = function() { (e.q = e.q || []).push(arguments) };
+        e.q = e.q || [], t.BotStarApi = e;
+        !function() {
+            var t = a.createElement("script");
+            t.type = "text/javascript";
+            t.async = 1;
+            t.src = "https://widget.botstar.com/static/js/widget.js";
+            var e = a.getElementsByTagName("script")[0];
+            e.parentNode.insertBefore(t, e)
+        }();
+    }(window, document);
+</script>
+<!-- ⬆️ BotStar chatbot skripta -->
+
+</body>
+</html>
